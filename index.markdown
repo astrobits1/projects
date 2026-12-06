@@ -34,9 +34,9 @@ permalink: /
     text-align: left;
     font-size: 0.95rem;
     padding: 1.25rem;
-    border: 1px solid #d8dee8;
+    border: 1px solid var(--card-border);
     border-radius: 0.6rem;
-    background: #fff;
+    background: var(--surface);
   }
 
   /* The card's flex display overrides the browser's default [hidden] rule. */
@@ -48,13 +48,13 @@ permalink: /
   }
 
   .project-card p { margin: 0; }
-  .project-timespan { color: #596579; font-size: 0.9rem; }
+  .project-timespan { color: var(--muted); font-size: 0.9rem; }
   .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
   .project-tag {
     padding: 0.2rem 0.55rem;
     border-radius: 999px;
-    background: #edf2f8;
-    color: #34445b;
+    background: var(--tag-bg);
+    color: var(--tag-text);
     font-size: 0.8rem;
   }
 
