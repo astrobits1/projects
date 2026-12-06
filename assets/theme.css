@@ -44,8 +44,9 @@ pre,
 code,
 table,
 th,
-td {
-  transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease;
+td,
+img {
+  transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease, filter 220ms ease;
 }
 
 html,
@@ -96,6 +97,9 @@ a, a:visited { color: var(--link); }
 .report-page tr:nth-child(even) { background-color: var(--table-stripe); }
 code,
 pre { background-color: var(--code-bg); color: var(--text); }
+
+:root[data-theme="dark"] img { filter: invert(1); }
+:root:not([data-theme="dark"]) img { filter: none; }
 
 .theme-toggle {
   display: inline-flex;

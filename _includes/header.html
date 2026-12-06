@@ -73,7 +73,6 @@
       currentTheme = currentTheme === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", currentTheme);
       updateButton(currentTheme);
-      try { localStorage.setItem("site-theme", currentTheme); } catch (error) { /* Storage may be unavailable. */ }
     });
   })();
 </script>
