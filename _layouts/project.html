@@ -1,0 +1,154 @@
+---
+layout: default
+---
+
+<style>
+  .page-content .wrapper {
+    max-width: 1400px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .report-panel {
+    box-sizing: border-box;
+    padding: 1.25rem;
+    border: 1px solid #d8dee8;
+    border-radius: 0.6rem;
+    background: #fff;
+  }
+
+  .report-panel .post-header { margin-bottom: 1.5rem; }
+  .report-panel .post-title { margin-top: 0; }
+  .report-summary { margin-bottom: 0.75rem; }
+  .report-timespan { margin-bottom: 0.75rem; color: #596579; font-size: 0.9rem; }
+  .report-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .report-tag {
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background: #edf2f8;
+    color: #34445b;
+    font-size: 0.8rem;
+  }
+
+  .report-page .post-content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1.25rem 0;
+    border-radius: 0.4rem;
+  }
+
+  .report-image-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 1rem;
+    margin: 1.25rem 0;
+  }
+  .report-page .post-content .report-image-row img {
+    width: 100%;
+    margin: 0;
+  }
+  .report-page .post-content .report-image-row--compact img {
+    width: 75%;
+  }
+  @media (max-width: 600px) {
+    .report-image-row { grid-template-columns: 1fr; }
+  }
+
+  .report-image-text {
+    display: grid;
+    grid-template-columns: minmax(0, 25%) minmax(0, 1fr);
+    align-items: start;
+    gap: 1.25rem;
+    margin: 1.25rem 0;
+  }
+  .report-page .post-content .report-image-text img {
+    width: 100%;
+    margin: 0;
+  }
+  .report-image-text figure { margin: 0; }
+  .report-image-text > div {
+    align-self: center;
+    max-width: 36rem;
+  }
+  .report-image-text p { margin-top: 0; }
+  @media (max-width: 600px) {
+    .report-image-text { grid-template-columns: 1fr; }
+  }
+
+  .report-page .post-content table.parameter-table {
+    display: inline-table;
+    width: fit-content;
+    max-width: 100%;
+    justify-self: start;
+    margin: 0.75rem 0 1.5rem;
+  }
+  .report-page .post-content table.parameter-table th,
+  .report-page .post-content table.parameter-table td {
+    padding: 0.2rem 0.4rem;
+  }
+
+  .report-result-row {
+    display: grid;
+    grid-template-columns: minmax(0, 25%) minmax(18rem, 1fr) max-content;
+    align-items: center;
+    gap: 1.25rem;
+    margin: 1.25rem 0;
+  }
+  .report-result-row figure { margin: 0; }
+  .report-page .post-content .report-result-row img {
+    width: 100%;
+    margin: 0;
+  }
+  .report-result-row p { margin: 0; }
+  .report-page .post-content table.parameter-table { margin: 0; }
+  @media (max-width: 800px) {
+    .report-result-row { grid-template-columns: minmax(0, 1fr); }
+  }
+  .report-back-link { margin: 0 0 1rem; }
+  .report-back-link a {
+    display: inline-block;
+    padding: 0.4rem 0.75rem;
+    border: 1px solid #d8dee8;
+    border-radius: 0.4rem;
+    background: #fff;
+    color: #424242;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .report-back-link a:hover { background: #edf2f8; text-decoration: none; }
+</style>
+
+<nav class="report-back-link" aria-label="Back to project list">
+  <a href="{{ '/' | relative_url }}">← Projects</a>
+</nav>
+
+<article class="post report-page">
+  <div class="report-panel">
+    <header class="post-header">
+      <h1 class="post-title">{{ page.title | escape }}</h1>
+      {% if page.summary %}<p class="report-summary">{{ page.summary | escape }}</p>{% endif %}
+      {% if page.timespan %}<p class="report-timespan"><strong>Timespan:</strong> {{ page.timespan | escape }}</p>{% endif %}
+      {% if page.areas %}
+      <div class="report-tags" aria-label="Project areas">
+        {% for area in page.areas %}<span class="report-tag">{{ area | escape }}</span>{% endfor %}
+      </div>
+      {% endif %}
+    </header>
+
+    <div class="post-content">
+      {{ content }}
+    </div>
+  </div>
+</article>
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [["$", "$"], ["\\(", "\\)"]],
+      displayMath: [["$$", "$$"], ["\\[", "\\]"]]
+    }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
