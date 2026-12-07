@@ -115,14 +115,14 @@ $$
 
 
 For $|m| \ne 0$, we must take the linear combination of the wavefunctions for both $+m$ and $-m$ to get the wavefunction at that point. <br>
-Moreover, for $m>0$ the intereference will be <i>constructive</i>, and for $m<0$ the interference will be <i>destructive</i>.
+For $m > 0$, the constructive and destructive interference is given by:
 
 $$
-\Psi_{\text{constructive}}(r, \theta, \phi) = \frac{1}{\sqrt{2}}\bigg(\Psi_{n, l, m}(r, \theta, \phi) + \Psi_{n, l, -m}(r, \theta, \phi)\bigg) \qquad m \gt 0
+\Psi_{\text{constructive}}(r, \theta, \phi) = \frac{1}{\sqrt{2}}\bigg(\Psi_{n, l, m}(r, \theta, \phi) + \Psi_{n, l, -m}(r, \theta, \phi)\bigg)
 $$
 
 $$
-\Psi_{\text{destructive}}(r, \theta, \phi) = \frac{1}{\sqrt{2}}\bigg(\Psi_{n, l, m}(r, \theta, \phi) - \Psi_{n, l, -m}(r, \theta, \phi)\bigg) \qquad m \lt 0
+\Psi_{\text{destructive}}(r, \theta, \phi) = \frac{1}{\sqrt{2}}\bigg(\Psi_{n, l, m}(r, \theta, \phi) - \Psi_{n, l, -m}(r, \theta, \phi)\bigg)
 $$
 
 ## Probability
