@@ -5,6 +5,7 @@ Create a Markdown file in this directory, for example `_projects/orbit-estimator
 ```markdown
 ---
 layout: project
+index: 3
 title: Orbit Estimator
 timespan: Jan 2025 – Mar 2025
 areas:
@@ -20,6 +21,8 @@ this page.
 Add a `timespan` field for the project dates. Use one or more of these labels
 under `areas` for the project tags: `Systems Engineering`, `Physics`, and
 `Data Science / ML`. Listing multiple areas marks a project as multidisciplinary.
+Add a numeric `index` to control its position; lower numbers appear first.
+Projects without an index are listed afterward in title order.
 Projects are published at `/projects/<filename>/`.
 
 Project pages use the same Minima theme, card border, and tag styling as the Projects

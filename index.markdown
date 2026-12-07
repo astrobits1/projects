@@ -63,7 +63,9 @@ permalink: /
   .project-filter select { max-width: 100%; }
 </style>
 
-{% assign projects = site.projects | sort: "title" %}
+{% assign indexed_projects = site.projects | where_exp: "project", "project.index != nil" | sort: "index" %}
+{% assign unindexed_projects = site.projects | where_exp: "project", "project.index == nil" | sort: "title" %}
+{% assign projects = indexed_projects | concat: unindexed_projects %}
 {% assign all_areas = site.projects | map: "areas" | join: "|" | split: "|" | uniq | sort %}
 <div class="project-filter">
   <label for="project-area-filter">Filter by</label>

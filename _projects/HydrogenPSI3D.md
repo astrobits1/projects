@@ -1,5 +1,6 @@
 ---
 layout: project
+index: 2
 title: "Hydrogen Ψ-3D"
 timespan: Jan 2026
 areas:

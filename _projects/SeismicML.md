@@ -1,5 +1,6 @@
 ---
 layout: project
+index: 1
 title: "SeismicML"
 timespan: Oct 2026 - Present
 areas:
