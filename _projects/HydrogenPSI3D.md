@@ -26,7 +26,7 @@ Moreover, as an attempt to understand the mathematical composition of the wavefu
 
 The wavefunction can be decomposed into two parts:
 - <b>Radial</b>: $R_{n, l}(r)$ - Controlling how the waveform changes based on distance from origin $r$
-- <b>Angular</b>: $Y_{l, m}(\theta, \phi)$ - Controlling how the waveform changes based on angular position in terms of polar ($\theta$) and azimuthal angle ($\phi$)
+- <b>Angular</b>: $Y_{l, m}(\theta, \phi)$ - Controlling how the waveform changes based on angular position in terms of polar ($\phi$) and azimuthal angle ($\theta$)
 
 $$
 \Psi_{n, l, m}(r, \theta, \phi) = R_{n, l}(r)Y_{l, m}(\theta, \phi)
@@ -108,7 +108,7 @@ $$
 
 $$
 \int_0^{2\pi}\int_0^\pi |Y_l^m(\theta,\phi)|^2
-\sin\theta\,d\theta\,d\phi = 1
+\sin\phi\,d\phi\,d\theta = 1
 $$
 
 ## Linear Combination
@@ -118,25 +118,35 @@ For $|m| \ne 0$, we must take the linear combination of the wavefunctions for bo
 Moreover, for $m>0$ the intereference will be <i>constructive</i>, and for $m<0$ the interference will be <i>destructive</i>.
 
 $$
-\Psi_{\text{constructive}}(r, \theta, \phi) = \Psi_{n, l, m}(r, \theta, \phi) + \Psi_{n, l, -m}(r, \theta, \phi) \qquad |m| \gt 0
+\Psi_{\text{constructive}}(r, \theta, \phi) = \Psi_{n, l, m}(r, \theta, \phi) + \Psi_{n, l, -m}(r, \theta, \phi) \qquad m \gt 0
 $$
 
 $$
-\Psi_{\text{destructive}}(r, \theta, \phi) = \Psi_{n, l, m}(r, \theta, \phi) - \Psi_{n, l, -m}(r, \theta, \phi) \qquad |m| \lt 0
+\Psi_{\text{destructive}}(r, \theta, \phi) = \Psi_{n, l, m}(r, \theta, \phi) - \Psi_{n, l, -m}(r, \theta, \phi) \qquad m \lt 0
 $$
+
+## Probability
+
+Finally, the probability of finding the electron at a point can be given by:
+
+$$
+dP = |\Psi_{n, l, m}(r, \theta, \phi)|^2 r^2 sin\phi \,dr \,d\theta \,d\phi
+$$
+
+And, $\int dP = 1$
 
 ## Rendering
 
 - The probability densities in space are sampled spherically with varying $\,dr$, $\,d\theta$ and $\,d\phi$ granularities based on the orbital being rendered to improve visualization.
-- For every $\,dr$ increment, the densities are taken for polar and azimuthal angles, until the probability densities add up to a sufficiently high number ($\gt 0.97$)
-- Probability densities are then pointwise normalized between $[0, 1]$ using <i>min-max normalization</i>:
+- For every $\,dr$ increment, the probabilities are calculated for polar and azimuthal angles, until the probabilities add up to a sufficiently high number ($\gt 0.97$)
+- Probabilities are then point wise normalized between $[0, 1]$ using <i>min-max normalization</i>:
 $$
 p_i = \frac{p_i - p_{\text{min}}}{p_{\text{max}}-p_{\text{min}}}
 $$
-- Points are given blue colour if $\Psi \gt 0$ and red if $\Psi \lt 0$.
+- Points are given blue colour if $Re(\Psi) \gt 0$ and red if $Re(\Psi) \lt 0$. It represents the sign of the real valued wavefunction.
 - There are two rendering modes:
-    - Opaque: Points are plotted with no transparency, and blue or red gradient is assigned based on the normalized probability density value across the entire blue or red channel. This gives a smooth render emphasizing the strength of areas.
-    - Transparent: Points are plotted with fixed blue and red channel values but alpha (transparency) is varied based on the normalized probability density values. This gives a more solid looking shaded render.
+    - Opaque: Points are plotted with no transparency, and blue or red gradient is assigned based on the normalized probability value across the entire blue or red channel. This gives a smooth render emphasizing the strength of areas.
+    - Transparent: Points are plotted with fixed blue and red channel values but alpha (transparency) is varied based on the normalized probability values. This gives a more solid looking shaded render.
 - Rendering was done using the `plotly` library.
 
 ## Results
