@@ -118,11 +118,11 @@ For $|m| \ne 0$, we must take the linear combination of the wavefunctions for bo
 Moreover, for $m>0$ the intereference will be <i>constructive</i>, and for $m<0$ the interference will be <i>destructive</i>.
 
 $$
-\Psi_{\text{constructive}}(r, \theta, \phi) = \Psi_{n, l, m}(r, \theta, \phi) + \Psi_{n, l, -m}(r, \theta, \phi) \qquad m \gt 0
+\Psi_{\text{constructive}}(r, \theta, \phi) = \frac{1}{\sqrt{2}}\bigg(\Psi_{n, l, m}(r, \theta, \phi) + \Psi_{n, l, -m}(r, \theta, \phi)\bigg) \qquad m \gt 0
 $$
 
 $$
-\Psi_{\text{destructive}}(r, \theta, \phi) = \Psi_{n, l, m}(r, \theta, \phi) - \Psi_{n, l, -m}(r, \theta, \phi) \qquad m \lt 0
+\Psi_{\text{destructive}}(r, \theta, \phi) = \frac{1}{\sqrt{2}}\bigg(\Psi_{n, l, m}(r, \theta, \phi) - \Psi_{n, l, -m}(r, \theta, \phi)\bigg) \qquad m \lt 0
 $$
 
 ## Probability
