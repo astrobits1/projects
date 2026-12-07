@@ -137,7 +137,39 @@ $$
 - There are two rendering modes:
     - Opaque: Points are plotted with no transparency, and blue or red gradient is assigned based on the normalized probability density value across the entire blue or red channel. This gives a smooth render emphasizing the strength of areas.
     - Transparent: Points are plotted with fixed blue and red channel values but alpha (transparency) is varied based on the normalized probability density values. This gives a more solid looking shaded render.
+- Rendering was done using the `plotly` library.
 
 ## Results
 
 The following renders were obtained for different quantum numbers:
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="{{ '/assets/images/projects/hydrogenpsi3d/1s.png' | relative_url }}" alt="1s orbital render" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/2pz.png' | relative_url }}" alt="2pz orbital render" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/3dxz.png' | relative_url }}" alt="3dxz orbital render" style="width: 100%; height: auto;"> |
+| <img src="{{ '/assets/images/projects/hydrogenpsi3d/3dx2y2.png' | relative_url }}" alt="3dx2y2 orbital render" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/4f1.png' | relative_url }}" alt="4f1 orbital render" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/4f3.png' | relative_url }}" alt="4f3 orbital render" style="width: 100%; height: auto;"> |
+| <img src="{{ '/assets/images/projects/hydrogenpsi3d/5g2.png' | relative_url }}" alt="5g2 orbital render" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/5g4.png' | relative_url }}" alt="5g4 orbital render" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/5g5.png' | relative_url }}" alt="5g5 orbital render" style="width: 100%; height: auto;"> |
+| <img src="{{ '/assets/images/projects/hydrogenpsi3d/op1.png' | relative_url }}" alt="Opaque render 1" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/op2.png' | relative_url }}" alt="Opaque render 2" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/op3.png' | relative_url }}" alt="Opaque render 3" style="width: 100%; height: auto;"> |
+
+#### Bonus: Hypothetical higher orbital render (10l)
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="{{ '/assets/images/projects/hydrogenpsi3d/10l6.png' | relative_url }}" alt="10l6 orbital render" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/10l7.png' | relative_url }}" alt="10l7 orbital render" style="width: 100%; height: auto;"> | <img src="{{ '/assets/images/projects/hydrogenpsi3d/op4.png' | relative_url }}" alt="Opaque render 4" style="width: 100%; height: auto;"> |
+
+## References
+
+- MIT OpenCourseWare
+    - [Radial Wavefunction](https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/deeb48a91ae2ee6ff73a694a70d3d563_MIT5_73F18_Lec28.pdf)
+    - [Angular Wavefunction](https://ocw.mit.edu/courses/6-974-fundamentals-of-photonics-quantum-electronics-spring-2006/8a3eb732190cc7fc2520fa122bed8dcd_hydrogen_atom.pdf)
+- Wolfram
+    - [Associated Laguerre Polynomials](https://mathworld.wolfram.com/AssociatedLaguerrePolynomial.html)
+    - [Associated Legendre Polynomials](https://mathworld.wolfram.com/AssociatedLegendrePolynomial.html)
+
+## AI Usage Disclosure
+
+- AI was used for understanding specifics used to make certain aspects of the project work (like linear combination).
+- All code was hand authored.
+
+## Source
+
+Source code is available on [Github](https://github.com/astrobits1/hydrogen-psi3d)
