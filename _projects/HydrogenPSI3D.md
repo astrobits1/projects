@@ -64,7 +64,7 @@ Source: [Wolfram](https://mathworld.wolfram.com/AssociatedLaguerrePolynomial.htm
 The angular wavefunction is given by:
 
 $$
-Y_{l, m}(\theta,\phi)=(-1)^m\sqrt{\frac{2l+1}{4\pi}\frac{(l-m)!}{(l+m)!}}\,P_l^m(\cos\theta)e^{im\phi}
+Y_{l, m}(\theta,\phi)=(-1)^m\sqrt{\frac{2l+1}{4\pi}\frac{(l-m)!}{(l+m)!}}\,P_l^m(\cos\phi)e^{im\theta}
 \qquad \text{(McQuarrie)}
 $$
 
