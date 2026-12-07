@@ -38,7 +38,7 @@ $$
 The radial wavefunction is given by:
 
 $$
-R_{n, l}(r) = -\left[\frac{(n - l - 1)!}{2n[(n+l)!]^3} \right] {\left( \frac{2}{na_0} \right)}^{l+3/2} r^l e^{-r/{na_0}} L_{n+1}^{2l+1}\left(\frac{2}{na_0}\right)
+R_{n, l}(r) = -\left[\frac{(n - l - 1)!}{2n[(n+l)!]^3} \right] {\left( \frac{2}{na_0} \right)}^{l+3/2} r^l e^{-r/{na_0}} L_{n-l-1}^{2l+1}\left(\frac{2}{na_0}\right)
 
 \qquad \text{(McQuarrie)}
 $$
